@@ -1,0 +1,31 @@
+{
+    "ship_id": "",
+    "event": "drift",
+    "sequence": [
+        {
+            "sog": 0.58,
+            "cog": 0.52,
+            "heading": 0.82
+        },
+        {
+            "sog": 0.57,
+            "cog": 0.51,
+            "heading": 0.81
+        },
+        {
+            "sog": 0.56,
+            "cog": 0.50,
+            "heading": 0.80
+        },
+        {
+            "sog": 0.55,
+            "cog": 0.49,
+            "heading": 0.79
+        },
+        {
+            "sog": 0.54,
+            "cog": 0.48,
+            "heading": 0.78
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "ship_id": "",
+    "event": "stop",
+    "sequence": [
+        {
+            "sog": 0.65,
+            "cog": 0.85,
+            "heading": 0.95
+        },
+        {
+            "sog": 0.45,
+            "cog": 0.85,
+            "heading": 0.95
+        },
+        {
+            "sog": 0.25,
+            "cog": 0.85,
+            "heading": 0.95
+        },
+        {
+            "sog": 0.05,
+            "cog": 0.85,
+            "heading": 0.95
+        },
+        {
+            "sog": 0.00,
+            "cog": 0.85,
+            "heading": 0.95
+        },
+        {
+            "sog": 0.00,
+            "cog": 0.85,
+            "heading": 0.95
+        },
+        {
+            "sog": 0.00,
+            "cog": 0.85,
+            "heading": 0.95
+        }
+    ]
+}

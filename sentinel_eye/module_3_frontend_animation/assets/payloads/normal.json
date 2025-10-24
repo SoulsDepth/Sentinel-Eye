@@ -1,0 +1,31 @@
+{
+    "ship_id": "",
+    "event": "normal",
+    "sequence": [
+        {
+            "sog": 0.65,
+            "cog": 0.85,
+            "heading": 0.95
+        },
+        {
+            "sog": 0.63,
+            "cog": 0.87,
+            "heading": 0.97
+        },
+        {
+            "sog": 0.66,
+            "cog": 0.88,
+            "heading": 0.96
+        },
+        {
+            "sog": 0.64,
+            "cog": 0.86,
+            "heading": 0.94
+        },
+        {
+            "sog": 0.65,
+            "cog": 0.85,
+            "heading": 0.95
+        }
+    ]
+}

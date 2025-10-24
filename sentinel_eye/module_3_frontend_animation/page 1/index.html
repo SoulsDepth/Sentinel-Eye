@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Sentinel-Eye</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preload" href="../assets/fonts/Montserrat/static/Montserrat-Regular.ttf" as="font" type="font/ttf"
+        crossorigin />
+    <link rel="preload" href="../assets/fonts/Poppins/Poppins-Regular.ttf" as="font" type="font/ttf" crossorigin />
+</head>
+
+<body>
+    <header>
+        <h1>Sentinel-Eye</h1>
+        <p class="subtitle">Choose the vessel to begin the watch...</p>
+    </header>
+
+    <main>
+        <section class="ship-container">
+            <div class="ship-card" data-imo="9232917">
+                <h2>Desh Prem</h2>
+                <p>IMO: 9232917</p>
+                <p>Ongole → Bhubaneswar</p>
+            </div>
+
+            <div class="ship-card" data-imo="9263734">
+                <h2>Desh Shakti</h2>
+                <p>IMO: 9263734</p>
+                <p>Mumbai → Goa</p>
+            </div>
+
+            <div class="ship-card" data-imo="9297498">
+                <h2>Desh Vaibhav</h2>
+                <p>IMO: 9297498</p>
+                <p>Kochi → Lakshadweep</p>
+            </div>
+        </section>
+
+        <button id="add-ship">+ Add Ship</button>
+
+        <div id="form-popup" class="hidden">
+            <form id="ship-form">
+                <input type="text" id="ship-name" placeholder="Ship Name" required />
+                <input type="text" id="imo-number" placeholder="IMO Number" required />
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+        <!-- Confirmation message floats outside the popup -->
+        <p id="confirmation" class="hidden">Ship will be added after verification</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

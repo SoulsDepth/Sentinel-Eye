@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sentinel-Eye Map</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- Page 2 stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Map canvas -->
+    <div id="map"></div>
+
+    <!-- Sidebar controls -->
+    <aside id="sidebar">
+        <h3>Erratic Movements</h3>
+
+        <button id="stop-btn">Sudden Stop</button>
+        <button id="flip-btn">Course Flip</button>
+        <button id="drift-btn">Heading Drift</button>
+
+        <!-- OLED feedback panel -->
+        <section class="oled-panel">
+            <div class="oled-header">
+                <div id="oled-led" class="led led-green"></div>
+                <div id="oled-buzzer" class="buzzer"></div>
+            </div>
+            <div id="oled-message" class="oled-message">Normal Movements!!!</div>
+        </section>
+    </aside>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Page 2 script with module support -->
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,31 @@
+{
+    "ship_id": "",
+    "event": "flip",
+    "sequence": [
+        {
+            "sog": 0.62,
+            "cog": 0.45,
+            "heading": 0.46
+        },
+        {
+            "sog": 0.61,
+            "cog": 0.44,
+            "heading": 0.45
+        },
+        {
+            "sog": 0.60,
+            "cog": 0.92,
+            "heading": 0.46
+        },
+        {
+            "sog": 0.59,
+            "cog": 0.91,
+            "heading": 0.45
+        },
+        {
+            "sog": 0.58,
+            "cog": 0.90,
+            "heading": 0.46
+        }
+    ]
+}
